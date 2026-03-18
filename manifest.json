@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "DEWD Timer",
+  "version": "1.0",
+  "description": "The 15-minute drawing timer by DEWD.COOL Built for daily creative practice. Commit to the time. No erasing, no overthinking, just draw.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["storage", "alarms", "activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"]
+}
